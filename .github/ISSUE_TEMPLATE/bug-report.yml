@@ -1,4 +1,4 @@
-name: "Bug Report / 问题反馈"
+name: "Bug Report"
 description: "Report a playback, UI, format decoding, or macOS compatibility issue."
 title: "[Bug] "
 labels: ["bug"]
@@ -12,7 +12,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: "HIFI X Player Version / 软件版本"
+      label: "HIFI X Player Version"
       placeholder: "e.g., 1.2.3 (Build 51)"
     validations:
       required: true
@@ -20,7 +20,7 @@ body:
   - type: input
     id: macos
     attributes:
-      label: "macOS Version & Chip / 系统版本与芯片"
+      label: "macOS Version & Chip"
       placeholder: "e.g., macOS 15.2, Apple Silicon (M2) or Intel"
     validations:
       required: true
@@ -28,7 +28,7 @@ body:
   - type: input
     id: output-device
     attributes:
-      label: "Output Device / 输出设备"
+      label: "Output Device"
       placeholder: "e.g., Topping DX5 II (USB), MacBook Built-in Speakers, AirPods"
     validations:
       required: true
@@ -36,7 +36,7 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: "What happened? / 问题描述"
+      label: "What happened?"
       description: "Describe the issue clearly, including audio format (FLAC/APE/WAV/DSF/DFF/CUE) and sample rate if relevant."
     validations:
       required: true
@@ -44,7 +44,7 @@ body:
   - type: textarea
     id: steps
     attributes:
-      label: "Steps to Reproduce / 复现步骤"
+      label: "Steps to Reproduce"
       placeholder: |
         1. Connect ...
         2. Load file ...
@@ -55,4 +55,4 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: "Expected Behavior / 预期行为"
+      label: "Expected Behavior"

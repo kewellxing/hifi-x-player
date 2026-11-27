@@ -1,4 +1,4 @@
-name: "Feature Request / 功能建议"
+name: "Feature Request"
 description: "Suggest a new format, audio workflow, UI refinement, or platform feature."
 title: "[Feature] "
 labels: ["enhancement"]
@@ -6,19 +6,19 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: "What problem or workflow would this improve? / 你希望解决什么场景或痛点？"
+      label: "What problem or workflow would this improve?"
     validations:
       required: true
 
   - type: textarea
     id: proposal
     attributes:
-      label: "Proposed Feature / 建议方案"
+      label: "Proposed Feature"
     validations:
       required: true
 
   - type: textarea
     id: context
     attributes:
-      label: "Additional Context / 补充说明（可选）"
+      label: "Additional Context (optional)"
       placeholder: "e.g., NAS/WebDAV/Subsonic library, specific DAC feature, keyboard shortcut..."

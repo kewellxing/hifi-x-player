@@ -1,4 +1,4 @@
-name: "USB DAC Compatibility Report / USB DAC 实测兼容报告"
+name: "USB DAC Compatibility Report"
 description: "Share your Core Audio Hog Mode, sample-rate switching, or DoP v1.1 test results for your USB DAC."
 title: "[DAC] <Brand & Model> — <PASS / PARTIAL / ISSUE>"
 labels: ["dac-compatibility"]
@@ -7,12 +7,11 @@ body:
     attributes:
       value: |
         Thank you for helping grow the verified macOS USB DAC compatibility matrix!
-        感谢分享你的外接 DAC 实测结果，帮助更多 Mac 烧友参考！
 
   - type: input
     id: dac-model
     attributes:
-      label: "DAC Brand & Model / DAC 品牌与型号"
+      label: "DAC Brand & Model"
       placeholder: "e.g., Topping DX5 II, SMSL SU-1, FiiO K7, Chord Mojo 2, RME ADI-2 DAC FS"
     validations:
       required: true
@@ -20,7 +19,7 @@ body:
   - type: input
     id: connection
     attributes:
-      label: "Connection / 连接方式"
+      label: "Connection"
       placeholder: "e.g., Direct USB-C to USB-B, USB-C hub, Thunderbolt dock"
     validations:
       required: true
@@ -28,7 +27,7 @@ body:
   - type: input
     id: system
     attributes:
-      label: "Mac Model & macOS Version / Mac 机型与系统版本"
+      label: "Mac Model & macOS Version"
       placeholder: "e.g., MacBook Pro M3 Pro, macOS 15.2"
     validations:
       required: true
@@ -36,7 +35,7 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: "HIFI X Player Version / 播放器版本"
+      label: "HIFI X Player Version"
       placeholder: "e.g., 1.2.3 (Build 51)"
     validations:
       required: true
@@ -44,7 +43,7 @@ body:
   - type: checkboxes
     id: rates
     attributes:
-      label: "Tested Sample Rates / 实测通过的采样率"
+      label: "Tested Sample Rates"
       options:
         - label: "44.1 kHz (16/24-bit PCM)"
         - label: "48 kHz (16/24-bit PCM)"
@@ -59,7 +58,7 @@ body:
   - type: dropdown
     id: hog-mode
     attributes:
-      label: "Exclusive Hog Mode & Signal Path Verdict / 独占模式与链路状态"
+      label: "Exclusive Hog Mode & Signal Path Verdict"
       options:
         - "PASS — BIT-PERFECT · Sample-Exact (0 underruns)"
         - "PARTIAL — Plays exclusively, some rates or DoP had issues"
@@ -71,6 +70,6 @@ body:
   - type: textarea
     id: diagnostics
     attributes:
-      label: "Notes or Exported Diagnostics JSON (optional) / 备注或导出的诊断信息（可选）"
-      description: "You can click Export in the diagnostics panel and paste relevant device/format details (no personal data is included)."
+      label: "Notes, Signal Path Card, or Diagnostics JSON (optional)"
+      description: "You can attach a Signal Path Share Card PNG or paste device/format details from Export Diagnostics (no personal data is included)."
       placeholder: "Physical format observed, DoP behavior, any clicks/pops or sample-rate quirks..."
