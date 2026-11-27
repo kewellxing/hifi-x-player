@@ -1,0 +1,14 @@
+Copyright (c) 2026 HIFI X Player. All rights reserved.
+
+HIFI X Player is proprietary, closed-source commercial software for macOS.
+
+This repository is published solely for official release distribution metadata,
+documentation, checksums, compatibility tracking, and community issue reporting.
+Downloading or using HIFI X Player binaries is governed by the HIFI X Player
+End-User License Terms:
+
+  https://www.hifixplayer.com/terms.html
+
+Third-Party Notices:
+- Monkey's Audio (APE) decoding incorporates the official Monkey's Audio SDK,
+  licensed under the BSD 3-Clause License (Copyright Matthew T. Ashland).
