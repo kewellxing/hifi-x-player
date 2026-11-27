@@ -60,18 +60,18 @@
 - **菜单栏迷你播放器：** 在 macOS 顶部状态栏实时显示采样率 / DSD 状态，支持点击/拖动进度条 Seek、切歌及快捷打开分享卡片。
 - **中英双语 & 隐私优先：** 一键切换 `中 / EN`；联网歌词默认关闭，需手动开启；本地 `.lrc` / `.txt` 歌词完全离线运行。
 
-<details>
-<summary><strong>更多界面预览（月夜星轨皮肤 & Pocket 便携皮肤）</strong></summary>
+<details open>
+<summary><strong>更多界面预览（信号链路验证卡片 &amp; Pocket 便携频谱模式）</strong></summary>
 <br>
 <table>
   <tr>
-    <td width="64%" align="center">
-      <img src="assets/skin-moonlight.jpg" alt="月夜星轨皮肤"><br>
-      <sub><strong>月夜星轨（Moonlit Orbit）</strong> — 氛围背景 + 120 段频谱环 + 立体声场监测</sub>
+    <td width="66%" align="center">
+      <img src="assets/signal-path-card.jpg" alt="信号链路验证分享卡片"><br>
+      <sub><strong>一键信号链路分享卡片（<code>⌘⇧S</code>）</strong> — 2× 高清 PNG，真实呈现 DAC 独占链路、12/12 CRC、16K FFT 与 REF 95/100</sub>
     </td>
-    <td width="36%" align="center">
-      <img src="assets/skin-pocket.jpg" alt="Pocket 便携皮肤"><br>
-      <sub><strong>Pocket 模式</strong> — 精巧便携 Hi-Fi 播放器布局</sub>
+    <td width="34%" align="center">
+      <img src="assets/skin-pocket-en.jpg" alt="Pocket 便携频谱皮肤"><br>
+      <sub><strong>Pocket 便携模式</strong> — 复古 Hi-Fi 播放器布局 + 实时对数频谱与动态范围监测</sub>
     </td>
   </tr>
 </table>

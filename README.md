@@ -60,18 +60,18 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **Menu Bar Mini Player:** Live sample-rate / DSD status badge in the macOS menu bar with a seekable progress bar, transport controls, and quick Share Card access.
 - **Bilingual & Privacy-First:** Instant **English / 中文** UI toggle; online lyrics search (LRCLIB, NetEase, QQ Music) is **disabled by default** until you explicitly opt in; local `.lrc` / `.txt` lyrics work 100% offline.
 
-<details>
-<summary><strong>More Screenshots (Moonlit Orbit Skin & Pocket DAP Skin)</strong></summary>
+<details open>
+<summary><strong>Signal Path Verification Card &amp; Pocket DAP Mode</strong></summary>
 <br>
 <table>
   <tr>
-    <td width="64%" align="center">
-      <img src="assets/skin-moonlight.jpg" alt="Moonlit Orbit Skin"><br>
-      <sub><strong>Moonlit Orbit</strong> — Procedural atmosphere + 120-band spectrum + stereo phase/width/image monitor</sub>
+    <td width="66%" align="center">
+      <img src="assets/signal-path-card.jpg" alt="HIFI X Player Signal Path Share Card"><br>
+      <sub><strong>One-Click Signal Path Share Card (<code>⌘⇧S</code>)</strong> — 2× Retina PNG showing verified DAC chain, 12/12 CRC, 16K FFT Hi-Res extension, and REF 95/100</sub>
     </td>
-    <td width="36%" align="center">
-      <img src="assets/skin-pocket.jpg" alt="Pocket DAP Skin"><br>
-      <sub><strong>Pocket Mode</strong> — Compact Hi-Fi DAP interface</sub>
+    <td width="34%" align="center">
+      <img src="assets/skin-pocket-en.jpg" alt="HIFI X Player Pocket DAP Spectrum Mode"><br>
+      <sub><strong>Pocket DAP Mode</strong> — Compact portable Hi-Fi layout with live logarithmic spectrum &amp; DR meter</sub>
     </td>
   </tr>
 </table>
