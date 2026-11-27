@@ -1,0 +1,58 @@
+name: "Bug Report / 问题反馈"
+description: "Report a playback, UI, format decoding, or macOS compatibility issue."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** paste private license keys, machine codes, or order numbers here.
+        For license or purchase issues, email **support@hifixplayer.com**.
+
+  - type: input
+    id: version
+    attributes:
+      label: "HIFI X Player Version / 软件版本"
+      placeholder: "e.g., 1.2.3 (Build 51)"
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: "macOS Version & Chip / 系统版本与芯片"
+      placeholder: "e.g., macOS 15.2, Apple Silicon (M2) or Intel"
+    validations:
+      required: true
+
+  - type: input
+    id: output-device
+    attributes:
+      label: "Output Device / 输出设备"
+      placeholder: "e.g., Topping DX5 II (USB), MacBook Built-in Speakers, AirPods"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened? / 问题描述"
+      description: "Describe the issue clearly, including audio format (FLAC/APE/WAV/DSF/DFF/CUE) and sample rate if relevant."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce / 复现步骤"
+      placeholder: |
+        1. Connect ...
+        2. Load file ...
+        3. Click ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior / 预期行为"

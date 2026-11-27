@@ -1,0 +1,76 @@
+name: "USB DAC Compatibility Report / USB DAC 实测兼容报告"
+description: "Share your Core Audio Hog Mode, sample-rate switching, or DoP v1.1 test results for your USB DAC."
+title: "[DAC] <Brand & Model> — <PASS / PARTIAL / ISSUE>"
+labels: ["dac-compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping grow the verified macOS USB DAC compatibility matrix!
+        感谢分享你的外接 DAC 实测结果，帮助更多 Mac 烧友参考！
+
+  - type: input
+    id: dac-model
+    attributes:
+      label: "DAC Brand & Model / DAC 品牌与型号"
+      placeholder: "e.g., Topping DX5 II, SMSL SU-1, FiiO K7, Chord Mojo 2, RME ADI-2 DAC FS"
+    validations:
+      required: true
+
+  - type: input
+    id: connection
+    attributes:
+      label: "Connection / 连接方式"
+      placeholder: "e.g., Direct USB-C to USB-B, USB-C hub, Thunderbolt dock"
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: "Mac Model & macOS Version / Mac 机型与系统版本"
+      placeholder: "e.g., MacBook Pro M3 Pro, macOS 15.2"
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: "HIFI X Player Version / 播放器版本"
+      placeholder: "e.g., 1.2.3 (Build 51)"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: rates
+    attributes:
+      label: "Tested Sample Rates / 实测通过的采样率"
+      options:
+        - label: "44.1 kHz (16/24-bit PCM)"
+        - label: "48 kHz (16/24-bit PCM)"
+        - label: "88.2 kHz"
+        - label: "96 kHz"
+        - label: "176.4 kHz"
+        - label: "192 kHz"
+        - label: "352.8 / 384 kHz or higher"
+        - label: "DSD via DoP v1.1 (DSD64 / DSD128 / DSD256)"
+        - label: "DSD → PCM (64-bit Linear-Phase)"
+
+  - type: dropdown
+    id: hog-mode
+    attributes:
+      label: "Exclusive Hog Mode & Signal Path Verdict / 独占模式与链路状态"
+      options:
+        - "PASS — BIT-PERFECT · Sample-Exact (0 underruns)"
+        - "PARTIAL — Plays exclusively, some rates or DoP had issues"
+        - "SHARED — Fell back to Compatible (Non-Bit-Perfect)"
+        - "FAIL — Could not initialize or play"
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Notes or Exported Diagnostics JSON (optional) / 备注或导出的诊断信息（可选）"
+      description: "You can click Export in the diagnostics panel and paste relevant device/format details (no personal data is included)."
+      placeholder: "Physical format observed, DoP behavior, any clicks/pops or sample-rate quirks..."
