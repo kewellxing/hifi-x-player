@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Download / 官方网站与下载
+    url: https://www.hifixplayer.com/
+    about: Learn more about HIFI X Player or download from the official mirror.
+  - name: Buy or Redeem License / 购买或兑换离线许可证
+    url: https://www.hifixplayer.com/buy.html
+    about: One-time license purchase (60-minute full free trial included).
+  - name: Support & License Recovery / 客服支持与许可证找回
+    url: https://www.hifixplayer.com/support.html
+    about: Need help with an order or license activation? Visit support or email support@hifixplayer.com (never post private license keys in public issues).
+  - name: Verified USB DAC Compatibility List / USB DAC 实测兼容清单
+    url: https://www.hifixplayer.com/dac-compatibility.html
+    about: View currently verified USB DACs and Core Audio Hog Mode test results.
