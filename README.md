@@ -85,6 +85,12 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **System Requirements:** macOS 13.0 Ventura or later
 - **Official Mirror:** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
+### Install via Homebrew
+
+```bash
+brew install --cask kewellxing/tap/hifi-x-player
+```
+
 ### Verify Download Integrity (SHA-256)
 
 Every official release ships with a `.sha256` file. Verify your download before opening:
