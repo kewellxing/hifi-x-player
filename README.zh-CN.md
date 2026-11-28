@@ -85,6 +85,12 @@
 - **系统要求：** macOS 13.0 Ventura 及以上
 - **官网镜像：** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
+### 通过 Homebrew 安装
+
+```bash
+brew install --cask kewellxing/tap/hifi-x-player
+```
+
 ### 校验安装包完整性（SHA-256）
 
 每次正式发布均附带 `.sha256` 校验文件，安装前可在终端核对：
