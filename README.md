@@ -1,29 +1,29 @@
 <p align="center">
-  <img src="assets/app-icon.png" alt="HIFI X Player App Icon" width="112" height="112">
+<img src="assets/app-icon.png" alt="HIFI X Player App Icon" width="112" height="112">
 </p>
 
 <h1 align="center">HIFI X Player</h1>
 
 <p align="center">
-  <strong>Verifiable Bit-Perfect Local Hi-Fi Music Player for macOS</strong><br>
-  Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM / FLAC / APE / DSD (DoP v1.1) · 16K FFT Lossless Audit
+<strong>Verifiable Bit-Perfect Local Hi-Fi Music Player for macOS</strong><br>
+Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM / FLAC / APE / DSD (DoP v1.1) · 16K FFT Lossless Audit
 </p>
 
 <p align="center">
-  <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
-  <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.2.3_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
-  <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
-  <a href="https://www.hifixplayer.com/buy.html"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_One--Time_$11.22-2b3137?style=for-the-badge" alt="Pricing"></a>
+<a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
+<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.2.4_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
+<img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
+<a href="https://www.hifixplayer.com/buy.html"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_One--Time_$11.22-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/dac-compatibility.html">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide.html">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
+<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/dac-compatibility.html">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide.html">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="assets/app-preview-en.jpg" alt="HIFI X Player macOS Main Disc Interface" width="100%">
+<img src="assets/app-preview-en.jpg" alt="HIFI X Player macOS Main Disc Interface" width="100%">
 </p>
 
 > **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility reports**, and **community issue tracking**.
@@ -47,8 +47,8 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 ### 2. Broad Lossless & Hi-Res Format Support
 - **PCM Lossless:** `FLAC`, `WAV`, `AIFF`, `ALAC`, and native **Monkey's Audio (`.ape`)** 8/16/24-bit bit-exact decoding with APEv2 metadata, embedded cover art, and `.cue` sheet splitting.
 - **DSD Audio (`.dsf` / `.dff`):**
-  - **DoP v1.1 Native Passthrough (per-DAC opt-in):** Bit-exact `0x05` / `0xFA` framing inside 24-bit PCM carrier for DSD64 / DSD128 / DSD256 with exclusive/volume safety interlocks and anti-pop silence frames.
-  - **Multi-Stage 64-bit Linear-Phase DSD → PCM:** Adapts DSD64 / 128 / 256 / 512 to your DAC's highest supported 44.1 kHz-family rate, with `0 / +3 / +6 dB` gain presets, `-0.3 dBFS` soft-knee protection, and selectable **50 kHz (SACD standard) / 30 kHz / Off** linear-phase Kaiser ultrasonic low-pass filtering.
+- **DoP v1.1 Native Passthrough (per-DAC opt-in):** Bit-exact `0x05` / `0xFA` framing inside 24-bit PCM carrier for DSD64 / DSD128 / DSD256 with exclusive/volume safety interlocks and anti-pop silence frames.
+- **Multi-Stage 64-bit Linear-Phase DSD → PCM:** Adapts DSD64 / 128 / 256 / 512 to your DAC's highest supported 44.1 kHz-family rate, with `0 / +3 / +6 dB` gain presets, `-0.3 dBFS` soft-knee protection, and selectable **50 kHz (SACD standard) / 30 kHz / Off** linear-phase Kaiser ultrasonic low-pass filtering.
 - **Gapless Playback:** Sample-accurate gapless album transitions and seamless Repeat All looping for same-rate playlists.
 
 ### 3. Batch 16K FFT Lossless Audit & Signal Path Share Card
@@ -64,16 +64,16 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 <summary><strong>Signal Path Verification Card &amp; Pocket DAP Mode</strong></summary>
 <br>
 <table>
-  <tr>
-    <td width="66%" align="center">
-      <img src="assets/signal-path-card.jpg" alt="HIFI X Player Signal Path Share Card"><br>
-      <sub><strong>One-Click Signal Path Share Card (<code>⌘⇧S</code>)</strong> — 2× Retina PNG showing verified DAC chain, 12/12 CRC, 16K FFT Hi-Res extension, and REF 95/100</sub>
-    </td>
-    <td width="34%" align="center">
-      <img src="assets/skin-pocket-en.jpg" alt="HIFI X Player Pocket DAP Spectrum Mode"><br>
-      <sub><strong>Pocket DAP Mode</strong> — Compact portable Hi-Fi layout with live logarithmic spectrum &amp; DR meter</sub>
-    </td>
-  </tr>
+<tr>
+<td width="66%" align="center">
+<img src="assets/signal-path-card.jpg" alt="HIFI X Player Signal Path Share Card"><br>
+<sub><strong>One-Click Signal Path Share Card (<code>⌘⇧S</code>)</strong> — 2× Retina PNG showing verified DAC chain, 12/12 CRC, 16K FFT Hi-Res extension, and REF 95/100</sub>
+</td>
+<td width="34%" align="center">
+<img src="assets/skin-pocket-en.jpg" alt="HIFI X Player Pocket DAP Spectrum Mode"><br>
+<sub><strong>Pocket DAP Mode</strong> — Compact portable Hi-Fi layout with live logarithmic spectrum &amp; DR meter</sub>
+</td>
+</tr>
 </table>
 </details>
 
@@ -81,7 +81,7 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 
 ## Download & Installation
 
-- **Latest Release:** [`HiFiXPlayer-1.2.3-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (4.4 MB · Apple Silicon `arm64` + Intel `x86_64`)
+- **Latest Release:** [`HiFiXPlayer-1.2.4-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (4.56 MB · Apple Silicon `arm64` + Intel `x86_64`)
 - **System Requirements:** macOS 13.0 Ventura or later
 - **Official Mirror:** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
@@ -96,19 +96,19 @@ brew install --cask kewellxing/tap/hifi-x-player
 Every official release ships with a `.sha256` file. Verify your download before opening:
 
 ```bash
-shasum -a 256 HiFiXPlayer-1.2.3-universal.dmg
+shasum -a 256 HiFiXPlayer-1.2.4-universal.dmg
 ```
 
-Expected SHA-256 for **v1.2.3 (Build 51)**:
+Expected SHA-256 for **v1.2.4 (Build 52)**:
 ```text
-1036ba73f469b9d65942c394fa3b237b71a7ddd2655af384bd679e437c82ff27
+ecaa67d05abe5bdbd3fd6c24b3883ad079c6a59271564f5e909941e27a9eb285
 ```
 
 ### First-Launch Note (Early-Access Build — Not Yet Apple Notarized)
 
 > This early-access release is **not yet notarized with an Apple Developer ID**, so macOS Gatekeeper will show a standard unverified-developer warning on first launch. You can verify the exact SHA-256 checksum above before opening.
 
-1. Open `HiFiXPlayer-1.2.3-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
+1. Open `HiFiXPlayer-1.2.4-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
 2. Double-click **HIFI X Player.app** (if macOS blocks it, click **Done** / **OK**).
 3. Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to *"HIFI X Player was blocked"*.
 
@@ -148,5 +148,5 @@ HIFI X Player works with standard macOS **USB Audio Class 2.0 (UAC2)** DACs with
 ---
 
 <p align="center">
-  <sub>© 2026 HIFI X Player. All rights reserved. Local music, clearly played.</sub>
+<sub>© 2026 HIFI X Player. All rights reserved. Local music, clearly played.</sub>
 </p>
