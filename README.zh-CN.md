@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://www.hifixplayer.com/dac-compatibility.html">DAC 兼容表</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide.html">macOS 位完美指南</a> · <a href="CHANGELOG.md">更新日志</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC 兼容说明</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">macOS 位完美指南</a> · <a href="CHANGELOG.md">更新日志</a>
 </p>
 
 ---
@@ -26,7 +26,7 @@
   <img src="assets/app-preview-zh.jpg" alt="HIFI X Player macOS 黑胶唱盘主界面" width="100%">
 </p>
 
-> **仓库说明：** HIFI X Player 是一款商业闭源 macOS 软件。本官方公开仓库用于发布经校验的 **GitHub Releases 正式版安装包（Universal DMG + SHA-256）**、**公开更新日志**、**USB DAC 实测兼容报告** 以及 **社区 Issue 反馈**。
+> **仓库说明：** HIFI X Player 是一款商业闭源 macOS 软件。本官方公开仓库用于发布经校验的 **GitHub Releases 正式版安装包（Universal DMG + SHA-256）**、**公开更新日志**、**USB DAC 兼容与设置说明** 以及 **社区 Issue 反馈**。
 
 ---
 
@@ -118,31 +118,30 @@ shasum -a 256 HiFiXPlayer-1.2.3-universal.dmg
 
 - **60 分钟完整功能免费试听：** 下载即享 **60 分钟实际播放时长**（暂停与空闲不计时），全部位完美独占、DoP、16K FFT 专辑体检与分享卡片功能完整开放，无需注册账号或绑定信用卡。
 - **一次买断（无订阅制）：** **¥77 / US$11.22**（单台 Mac 永久使用 + 1 年免费更新权益）。采用本地 Ed25519 离线验签并保存于 macOS Keychain，**不做联网心跳检查**，1 年后现有版本永久可用。
-- **购买或兑换：** [前往官网购买](https://www.hifixplayer.com/buy.html) · [兑换激活码](https://www.hifixplayer.com/redeem.html)
+- **购买或兑换：** [前往官网购买](https://www.hifixplayer.com/buy) · [兑换激活码](https://www.hifixplayer.com/redeem)
 
 ---
 
-## USB DAC 实测兼容清单
+## USB DAC 兼容说明
 
-HIFI X Player 原生支持标准 macOS **USB Audio Class 2.0（UAC2）** 免驱外接 DAC。以下记录均来自真实 Core Audio 实测结果：
+HIFI X Player 基于 macOS 原生 Core Audio 架构，**无需额外驱动即可支持市面上绝大多数标准 USB DAC（USB Audio Class 2.0 / UAC2）**，未接外置解码器时也支持 Mac 内置扬声器、3.5 mm 耳机口、AirPlay 与蓝牙：
 
-| 设备型号 | 连接方式 | 实测采样率 | 独占 Hog Mode | 观测链路结论 |
+| 设备类型 | 连接方式 | PCM 与 DSD (DoP) 支持 | 兼容状态 | 输出链路与设置建议 |
 | --- | --- | --- | --- | --- |
-| **Topping DX5 II** | USB-C / UAC2 | 44.1 – 192 kHz（16/24-bit） | **通过** | `位完美 · 24 位样本精确`（12/12 PCM 矩阵验证、32-bit 整数物理格式、0 underruns） |
-| **标准 UAC2 USB DAC** *（拓品、双木三林、飞傲、Schiit、Chord、iFi、RME 等）* | USB 直连 / UAC2 | 硬件原生支持 PCM & DoP 采样率 | 支持 | 硬件暴露整数物理格式时自动进入独占严格链路 |
-| **Mac 内置扬声器 / 3.5 mm 耳机口** | 本机 Core Audio | 硬件原生支持采样率 | 共享模式 | 兼容播放（界面明确标注“非位完美”） |
-| **BlackHole 2ch** | 虚拟音频回环 | 44.1 – 192 kHz | 回环测试 | `回环已验证`（可选数字管线逐样本比对） |
+| **绝大多数标准 USB DAC 与音频接口** | USB-C / USB-A（UAC2） | 支持硬件原生 PCM 采样率；若 DAC 支持，可按需开启 DSD DoP v1.1 | **支持 · 免驱即插即用** | Core Audio 独占（Hog Mode）与自动采样率切换；开启 DoP 时需保持系统音量 100% 并关闭 DAC 内置 PEQ |
+| **纯 PCM USB DAC** | USB-C / USB-A（UAC2） | 支持硬件原生 PCM 采样率（DSD 自动转为纯净 24-bit PCM） | **支持 · PCM 模式** | 保持 DoP 关闭即可，HIFI X Player 会通过 64-bit SACD 超声波低通滤波输出纯净 24-bit PCM |
+| **Mac 内置扬声器 / 3.5 mm 耳机口 / AirPlay / 蓝牙** | 本机 / 无线 Core Audio | 硬件原生支持采样率 | 共享模式 | 无需外接 DAC 也可流畅播放（界面标注为共享兼容模式） |
 
-**欢迎提交你的 DAC 实测报告！** 免费试听 60 分钟后，欢迎点击 [提交 USB DAC 兼容报告](../../issues/new?template=dac-compatibility.yml)，帮助更多 Mac 烧友参考！
+**免费试听 60 分钟，直连你的 USB DAC 即可体验** — 查看完整 [macOS USB DAC 兼容与 DoP 设置说明](https://www.hifixplayer.com/dac-compatibility)。
 
 ---
 
 ## 社区、反馈与支持
 
-- **提交 USB DAC 实测兼容报告：** [新建 DAC 兼容报告](../../issues/new?template=dac-compatibility.yml)
+- **DAC 使用咨询：** [支持中心](https://www.hifixplayer.com/support) · [GitHub Issues](../../issues)
 - **反馈 Bug：** [提交 Bug 报告](../../issues/new?template=bug-report.yml)
 - **功能建议：** [提交功能建议](../../issues/new?template=feature-request.yml)
-- **官方客服支持：** [support@hifixplayer.com](mailto:support@hifixplayer.com) · [支持中心](https://www.hifixplayer.com/support.html)
+- **官方客服支持：** [support@hifixplayer.com](mailto:support@hifixplayer.com) · [支持中心](https://www.hifixplayer.com/support)
 - **安全漏洞上报：** 请参阅 [SECURITY.md](SECURITY.md)
 
 ---
