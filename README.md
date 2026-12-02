@@ -17,7 +17,7 @@ Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM
 </p>
 
 <p align="center">
-<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/dac-compatibility.html">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide.html">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
+<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 ---
@@ -26,7 +26,7 @@ Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM
 <img src="assets/app-preview-en.jpg" alt="HIFI X Player macOS Main Disc Interface" width="100%">
 </p>
 
-> **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility reports**, and **community issue tracking**.
+> **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility & setup notes**, and **community issue tracking**.
 
 ---
 
@@ -118,31 +118,30 @@ ecaa67d05abe5bdbd3fd6c24b3883ad079c6a59271564f5e909941e27a9eb285
 
 - **60-Minute Full-Feature Free Trial:** Every download includes **60 minutes of actual playback time** (paused/idle time does not count) with full Bit-Perfect, DoP, 16K FFT Audit, and Share Card features unlocked—no account or credit card required.
 - **One-Time Purchase (No Subscription):** **US$11.22 / ¥77** per Mac — permanent offline Ed25519 license stored locally in your macOS Keychain, including **1 year of free updates**. Existing versions never stop working after 1 year, and there is **no periodic online check-in**.
-- **Purchase or Redeem:** [Buy License](https://www.hifixplayer.com/buy.html) · [Redeem Code](https://www.hifixplayer.com/redeem.html)
+- **Purchase or Redeem:** [Buy License](https://www.hifixplayer.com/buy) · [Redeem Code](https://www.hifixplayer.com/redeem)
 
 ---
 
-## Verified USB DAC Compatibility
+## USB DAC Compatibility
 
-HIFI X Player works with standard macOS **USB Audio Class 2.0 (UAC2)** DACs without extra drivers. Every entry below reflects real Core Audio observations rather than marketing assumptions:
+HIFI X Player natively supports **most standard USB DACs on the market** via macOS Core Audio (**USB Audio Class 2.0 / UAC2**) — driver-free — plus Mac built-in speakers, 3.5 mm headphone jack, AirPlay, and Bluetooth:
 
-| Device | Interface | Observed Rates | Exclusive Hog Mode | Observed Verdict |
+| Device Type | Connection | PCM & DSD (DoP) Support | Compatibility | Output Path & Setup Notes |
 | --- | --- | --- | --- | --- |
-| **Topping DX5 II** | USB-C / UAC2 | 44.1 – 192 kHz (16/24-bit) | **PASS** | `BIT-PERFECT · 24-BIT SAMPLE-EXACT` (12/12 PCM matrix, 32-bit int physical, 0 underruns) |
-| **Standard UAC2 USB DACs** *(Topping, SMSL, FiiO, Schiit, Chord, iFi, RME, etc.)* | Direct USB / UAC2 | Device-supported native PCM & DoP rates | Supported | Automatic exclusive strict path when integer physical format is exposed |
-| **Mac Built-In Speakers / 3.5 mm Jack** | Internal Core Audio | Device-supported native rates | Shared Mode | Compatible (clearly labelled non-Bit-Perfect) |
-| **BlackHole 2ch** | Virtual Loopback | 44.1 – 192 kHz | Loopback | `LOOPBACK VERIFIED` (optional digital pipeline check) |
+| **Most Standard USB DACs & Audio Interfaces** | USB-C / USB-A (UAC2) | Native PCM up to your DAC's supported rates; opt-in DSD DoP v1.1 if supported | **Supported · Driver-Free** | Core Audio Exclusive (Hog Mode) & automatic sample-rate switching. Keep macOS volume at 100% and disable onboard DAC PEQ if enabling DoP. |
+| **PCM-Only USB DACs** | USB-C / USB-A (UAC2) | Native PCM up to your DAC's supported rates (DSD decoded to 24-bit PCM) | **Supported · PCM Mode** | Leave opt-in DoP OFF so HIFI X Player decodes DSD via its 64-bit SACD ultrasonic LPF to clean 24-bit PCM. |
+| **Mac Built-In Speakers / 3.5 mm Jack / AirPlay / Bluetooth** | Internal / Wireless Core Audio | Device-supported shared PCM rates | Shared Mode | Plays smoothly without an external USB DAC (labelled Shared Compatibility Mode). |
 
-**Own a USB DAC?** Test it free for 60 minutes and [submit a USB DAC Compatibility Report](../../issues/new?template=dac-compatibility.yml) so we can add your verified hardware to the community matrix!
+**Own a USB DAC?** Try HIFI X Player free for 60 minutes with your own setup — see the full [macOS USB DAC Compatibility & DoP Guide](https://www.hifixplayer.com/dac-compatibility).
 
 ---
 
 ## Community, Support & Feedback
 
-- **USB DAC Compatibility Reports:** [Submit DAC Report](../../issues/new?template=dac-compatibility.yml)
+- **DAC Setup Questions:** [Support Page](https://www.hifixplayer.com/support) · [Open an Issue](../../issues)
 - **Bug Reports:** [Open a Bug Report](../../issues/new?template=bug-report.yml)
 - **Feature Requests:** [Request a Feature](../../issues/new?template=feature-request.yml)
-- **Direct Support:** [support@hifixplayer.com](mailto:support@hifixplayer.com) · [Support Page](https://www.hifixplayer.com/support.html)
+- **Direct Support:** [support@hifixplayer.com](mailto:support@hifixplayer.com) · [Support Page](https://www.hifixplayer.com/support)
 - **Security Issues:** See [SECURITY.md](SECURITY.md)
 
 ---
