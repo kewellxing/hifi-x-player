@@ -13,7 +13,7 @@ Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM
 <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
 <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.2.4_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
 <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
-<a href="https://www.hifixplayer.com/buy.html"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_One--Time_$11.22-2b3137?style=for-the-badge" alt="Pricing"></a>
+<a href="https://www.hifixplayer.com/buy"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_Early_Access_$11.99-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
 
 <p align="center">
@@ -117,7 +117,7 @@ ecaa67d05abe5bdbd3fd6c24b3883ad079c6a59271564f5e909941e27a9eb285
 ## Free Trial & Licensing
 
 - **60-Minute Full-Feature Free Trial:** Every download includes **60 minutes of actual playback time** (paused/idle time does not count) with full Bit-Perfect, DoP, 16K FFT Audit, and Share Card features unlocked—no account or credit card required.
-- **One-Time Purchase (No Subscription):** **US$11.22 / ¥77** per Mac — permanent offline Ed25519 license stored locally in your macOS Keychain, including **1 year of free updates**. Existing versions never stop working after 1 year, and there is **no periodic online check-in**.
+- **One-Time Purchase (No Subscription):** Early-Access **US$11.99 / ¥88** per Mac (regular **US$19.99 / ¥148** after Apple notarization; early buyers upgrade to the notarized build at no extra cost) — permanent offline Ed25519 license stored locally in your macOS Keychain, including **1 year of free updates**. Existing versions never stop working after 1 year, and there is **no periodic online check-in**.
 - **Purchase or Redeem:** [Buy License](https://www.hifixplayer.com/buy) · [Redeem Code](https://www.hifixplayer.com/redeem)
 
 ---
