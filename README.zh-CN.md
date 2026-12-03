@@ -13,7 +13,7 @@
   <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/官网-hifixplayer.com-d4a259?style=for-the-badge" alt="官网"></a>
   <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/下载-v1.2.3_通用版_DMG-35c48c?style=for-the-badge" alt="下载最新版"></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ 通用版">
-  <a href="https://www.hifixplayer.com/buy.html"><img src="https://img.shields.io/badge/授权-60分钟免费试听_%7C_买断_¥77-2b3137?style=for-the-badge" alt="价格与试听"></a>
+  <a href="https://www.hifixplayer.com/buy?lang=zh"><img src="https://img.shields.io/badge/授权-60分钟免费试听_%7C_早鸟买断_¥88-2b3137?style=for-the-badge" alt="价格与试听"></a>
 </p>
 
 <p align="center">
@@ -117,7 +117,7 @@ shasum -a 256 HiFiXPlayer-1.2.3-universal.dmg
 ## 免费试听与买断授权
 
 - **60 分钟完整功能免费试听：** 下载即享 **60 分钟实际播放时长**（暂停与空闲不计时），全部位完美独占、DoP、16K FFT 专辑体检与分享卡片功能完整开放，无需注册账号或绑定信用卡。
-- **一次买断（无订阅制）：** **¥77 / US$11.22**（单台 Mac 永久使用 + 1 年免费更新权益）。采用本地 Ed25519 离线验签并保存于 macOS Keychain，**不做联网心跳检查**，1 年后现有版本永久可用。
+- **一次买断（无订阅制）：** 早鸟价 **¥88 / US$11.99**（苹果公证完成后恢复原价 **¥148 / US$19.99**，早鸟用户 1 年更新期内免费升级至公证版；支持微信支付 / Apple Pay / 银行卡 / PayPal）。单台 Mac 永久使用 + 1 年免费更新权益，采用本地 Ed25519 离线验签并保存于 macOS Keychain，**不做联网心跳检查**，1 年后现有版本永久可用。
 - **购买或兑换：** [前往官网购买](https://www.hifixplayer.com/buy) · [兑换激活码](https://www.hifixplayer.com/redeem)
 
 ---
