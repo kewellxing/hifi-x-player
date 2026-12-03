@@ -42,10 +42,11 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **Core Audio Exclusive (Hog Mode):** Takes exclusive ownership of USB Audio Class 2.0 DACs, bypassing the macOS system mixer and digital volume attenuation.
 - **Automatic Native Sample-Rate Switching:** Switches your DAC seamlessly across **44.1 / 48 / 88.2 / 96 / 176.4 / 192 kHz** (and device-supported rates) with **zero silent resampling**.
 - **Honest Signal-Path Diagnostics:** Live inspection of Source Format, Output Plan, Physical/Virtual Core Audio Format, Hog Mode, Digital Volume, Buffer Underruns (`0` required for sample-exact status), 12-case PCM CRC verification, and optional Loopback testing.
-- **Shared Compatibility Mode:** Automatically switches to non-exclusive playback on Mac built-in speakers, 3.5 mm headphone jack, Bluetooth, or AirPlay—and clearly labels the output as **non-Bit-Perfect**.
+- **Shared Compatibility Mode & Mastering Resampler:** Automatically switches to non-exclusive playback with a Core Audio Mastering-grade resampler on Mac built-in speakers, 3.5 mm headphone jack, Bluetooth, or AirPlay—clearly labeled as **non-Bit-Perfect**, while Strict Exclusive Mode remains **100% zero-resampling**.
 
-### 2. Broad Lossless & Hi-Res Format Support
-- **PCM Lossless:** `FLAC`, `WAV`, `AIFF`, `ALAC`, and native **Monkey's Audio (`.ape`)** 8/16/24-bit bit-exact decoding with APEv2 metadata, embedded cover art, and `.cue` sheet splitting.
+### 2. Broad Lossless, DSD & SACD ISO Support
+- **PCM Lossless:** `FLAC` (including ID3v2-prefixed FLAC files), `WAV`, `AIFF`, `ALAC`, and native **Monkey's Audio (`.ape`)** 8/16/24-bit bit-exact decoding with APEv2 metadata, embedded cover art, and `.cue` sheet splitting.
+- **Native Scarlet Book SACD `.iso` (Uncompressed & DST):** Directly reads stereo SACD `.iso` images (2048/2064-byte sectors), supporting both uncompressed DSD64 and **DST lossless compression** via a clean-room ISO/IEC 14496-3 Subpart 10 C decoder—with full DoP v1.1 passthrough and 64-bit DSD→PCM filtering.
 - **DSD Audio (`.dsf` / `.dff`):**
 - **DoP v1.1 Native Passthrough (per-DAC opt-in):** Bit-exact `0x05` / `0xFA` framing inside 24-bit PCM carrier for DSD64 / DSD128 / DSD256 with exclusive/volume safety interlocks and anti-pop silence frames.
 - **Multi-Stage 64-bit Linear-Phase DSD → PCM:** Adapts DSD64 / 128 / 256 / 512 to your DAC's highest supported 44.1 kHz-family rate, with `0 / +3 / +6 dB` gain presets, `-0.3 dBFS` soft-knee protection, and selectable **50 kHz (SACD standard) / 30 kHz / Off** linear-phase Kaiser ultrasonic low-pass filtering.
@@ -55,7 +56,8 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **Single-Track & Batch Album Audit (`⌘⇧B`):** Scans your playlist or recursively inspects album folders using repeated 16K Blackman-Harris FFT analysis (supporting PCM, APE, and uncompressed DSD) on a throttled background queue that never interrupts playback. Detects suspicious lossy-to-lossless transcodes, measures optional Hi-Res 23–40 kHz extension, exports **2× Retina PNG Album Audit Cards** and **CSV reports**, and offers one-click **"Play Clean Only"**.
 - **One-Click Signal Path Share Card (`⌘⇧S`):** Generates crisp 2× Retina PNG cards (Obsidian brushed metal or Translucent frosted glass) showing album art, real-time audio chain, and only genuinely verified evidence (12-case CRC, 16K FFT mini spectrum, and verified `REF 95/100` digital reference score when established).
 
-### 4. Tactile Audiophile UI & Menu Bar Mini Player
+### 4. Dedicated Music Library, Tactile UI & Menu Bar Mini Player
+- **Dedicated Music Library (`⌘⇧L`) & `.m3u8` Playlists (`⌥⌘S`):** SQLite + FSEvents watched folders with Album Cover Wall, Artists, All Tracks, audiophile format filters (`DSD` / `Hi-Res` / `Lossless`), instant search, UTF-8 `.m3u8` import/export, and automatic Library launch after DAC selection when starting with an empty queue.
 - **Six Curated Skins:** Disc (vinyl turntable with animated metallic tonearm & 120-band logarithmic spectrum), **Pocket** (portable Hi-Fi DAP style), plus four procedural atmosphere themes (**Dawn Titanium**, **Velocity Ice**, **Moonlit Orbit**, **Rain Neon**).
 - **Menu Bar Mini Player:** Live sample-rate / DSD status badge in the macOS menu bar with a seekable progress bar, transport controls, and quick Share Card access.
 - **Bilingual & Privacy-First:** Instant **English / 中文** UI toggle; online lyrics search (LRCLIB, NetEase, QQ Music) is **disabled by default** until you explicitly opt in; local `.lrc` / `.txt` lyrics work 100% offline.
