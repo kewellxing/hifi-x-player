@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/官网-hifixplayer.com-d4a259?style=for-the-badge" alt="官网"></a>
-  <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/下载-v1.2.3_通用版_DMG-35c48c?style=for-the-badge" alt="下载最新版"></a>
+  <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/下载-v1.3.0_通用版_DMG-35c48c?style=for-the-badge" alt="下载最新版"></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ 通用版">
   <a href="https://www.hifixplayer.com/buy?lang=zh"><img src="https://img.shields.io/badge/授权-60分钟免费试听_%7C_早鸟买断_¥88-2b3137?style=for-the-badge" alt="价格与试听"></a>
 </p>
@@ -81,7 +81,7 @@
 
 ## 下载与安装
 
-- **最新正式版：** [`HiFiXPlayer-1.2.3-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest)（4.4 MB · Apple Silicon `arm64` + Intel `x86_64` 通用版）
+- **最新正式版：** [`HiFiXPlayer-1.3.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest)（5.0 MB · Apple Silicon `arm64` + Intel `x86_64` 通用版）
 - **系统要求：** macOS 13.0 Ventura 及以上
 - **官网镜像：** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
@@ -96,19 +96,19 @@ brew install --cask kewellxing/tap/hifi-x-player
 每次正式发布均附带 `.sha256` 校验文件，安装前可在终端核对：
 
 ```bash
-shasum -a 256 HiFiXPlayer-1.2.3-universal.dmg
+shasum -a 256 HiFiXPlayer-1.3.0-universal.dmg
 ```
 
-**v1.2.3 (Build 51)** 官方预期 SHA-256：
+**v1.3.0 (Build 53)** 官方预期 SHA-256：
 ```text
-1036ba73f469b9d65942c394fa3b237b71a7ddd2655af384bd679e437c82ff27
+0b63d44c25c6e26427df7440e3e6ef197ad4bd462fda2751133323e538d7fc17
 ```
 
 ### 首次打开指引（早鸟版暂未进行 Apple 公证）
 
 > 当前早鸟直发版**暂未通过 Apple Developer ID 公证**，首次打开时 macOS Gatekeeper 会弹出常规安全提示。请先核对上方 SHA-256 校验值，再按以下 2 步打开：
 
-1. 打开 `HiFiXPlayer-1.2.3-universal.dmg`，将 **HIFI X Player.app** 拖入 **应用程序（Applications）** 文件夹。
+1. 打开 `HiFiXPlayer-1.3.0-universal.dmg`，将 **HIFI X Player.app** 拖入 **应用程序（Applications）** 文件夹。
 2. 双击打开 **HIFI X Player.app**（如弹出拦截提示，点击 **完成 / 好**）。
 3. 打开 **系统设置 → 隐私与安全性**，向下滚动至“安全性”区域，点击 *"已阻止使用 HIFI X Player"* 旁的 **仍要打开** 即可正常运行。
 
