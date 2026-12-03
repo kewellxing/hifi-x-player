@@ -11,7 +11,7 @@ Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM
 
 <p align="center">
 <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
-<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.2.4_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
+<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.3.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
 <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
 <a href="https://www.hifixplayer.com/buy"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_Early_Access_$11.99-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
@@ -81,7 +81,7 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 
 ## Download & Installation
 
-- **Latest Release:** [`HiFiXPlayer-1.2.4-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (4.56 MB · Apple Silicon `arm64` + Intel `x86_64`)
+- **Latest Release:** [`HiFiXPlayer-1.3.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (5.0 MB · Apple Silicon `arm64` + Intel `x86_64`)
 - **System Requirements:** macOS 13.0 Ventura or later
 - **Official Mirror:** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
@@ -96,19 +96,19 @@ brew install --cask kewellxing/tap/hifi-x-player
 Every official release ships with a `.sha256` file. Verify your download before opening:
 
 ```bash
-shasum -a 256 HiFiXPlayer-1.2.4-universal.dmg
+shasum -a 256 HiFiXPlayer-1.3.0-universal.dmg
 ```
 
-Expected SHA-256 for **v1.2.4 (Build 52)**:
+Expected SHA-256 for **v1.3.0 (Build 53)**:
 ```text
-ecaa67d05abe5bdbd3fd6c24b3883ad079c6a59271564f5e909941e27a9eb285
+0b63d44c25c6e26427df7440e3e6ef197ad4bd462fda2751133323e538d7fc17
 ```
 
 ### First-Launch Note (Early-Access Build — Not Yet Apple Notarized)
 
 > This early-access release is **not yet notarized with an Apple Developer ID**, so macOS Gatekeeper will show a standard unverified-developer warning on first launch. You can verify the exact SHA-256 checksum above before opening.
 
-1. Open `HiFiXPlayer-1.2.4-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
+1. Open `HiFiXPlayer-1.3.0-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
 2. Double-click **HIFI X Player.app** (if macOS blocks it, click **Done** / **OK**).
 3. Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to *"HIFI X Player was blocked"*.
 
