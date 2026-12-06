@@ -4,6 +4,29 @@ All notable user-facing changes to **HIFI X Player** for macOS are documented in
 
 ---
 
+## [3.0.0] (Build 300) — 2026-12-07
+
+### Added & Improved
+- **Industrial Studio 3.0 Console (`1240×800`):** Machined brushed-titanium studio console featuring a 33.3 RPM 3D vinyl platter, calibrated **Baerwald-A S-shaped tonearm geometry** (`<1.8°` tracking error across the entire disc), 384 kHz dual-mirror 8192-pt FFT spectrum, live stereo phase radar, and ~80% lower transparent GPU overdraw.
+- **Optional 64-bit IEEE-754 AudioDSP Studio (`⌘E`):** Planar-double 10-band Parametric EQ + built-in AutoEQ headphone library, 2×/4×/8× polyphase integer upsampling (linear & minimum phase), natural head-shadow Crossfeed, True-Peak Limiter, and 24-bit TPDF dither—automatically bypassed in strict `0-ULP` Bit-Perfect mode with honest signal-path reporting.
+- **14.52× End-to-End Vectorized & Lock-Free Engine:** Apple Silicon 128-byte cache-line isolated SPSC ring buffer with zero-copy `32-bit Int` passthrough, **189.4× faster** Music Library aggregation & instant **Spotlight Quick Search (`⌘K`)**, 64K Blackman-Harris windowed source-quality seeks, and faster DSD / Scarlet Book SACD `.iso` (DST) / APE decoding.
+
+---
+
+## [1.3.0] (Build 53) — 2026-12-03
+
+- Added a dedicated **Music Library (`⌘⇧L`)** powered by SQLite + FSEvents watched folders with Album Cover Wall, Artists, All Tracks, format filters, and instant search.
+- Added native **Scarlet Book SACD `.iso`** playback supporting both uncompressed DSD64 and **DST lossless compression** (DoP v1.1 passthrough and 64-bit DSD→PCM filtering).
+- Added a Core Audio Mastering-grade compatibility resampler for non-switchable devices while keeping Strict Exclusive Mode 100% zero-resampling, plus ID3v2-prefixed FLAC support.
+
+---
+
+## [1.2.4] (Build 52) — 2026-11-30
+
+- Added Built-in **My Playlists (`⌥⌘S`)** with exact CUE subtrack restoration and UTF-8 `.m3u8` import/export, plus a redesigned dark single-screen DAC onboarding wizard and instant menu bar language sync.
+
+---
+
 ## [1.2.3] (Build 51) — 2026-11-27
 
 ### Added

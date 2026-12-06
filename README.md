@@ -6,12 +6,12 @@
 
 <p align="center">
 <strong>Verifiable Bit-Perfect Local Hi-Fi Music Player for macOS</strong><br>
-Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM / FLAC / APE / DSD (DoP v1.1) · 16K FFT Lossless Audit
+Native Core Audio Exclusive (Hog Mode) · Industrial Studio 3.0 Console · PCM / FLAC / APE / DSD / SACD ISO · Optional 64-bit DSP · FFT Lossless Audit
 </p>
 
 <p align="center">
 <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
-<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v1.3.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
+<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v3.0.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
 <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
 <a href="https://www.hifixplayer.com/buy"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_Early_Access_$11.99-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
@@ -23,7 +23,7 @@ Native Core Audio Exclusive (Hog Mode) · Automatic Sample-Rate Switching · PCM
 ---
 
 <p align="center">
-<img src="assets/app-preview-en.jpg" alt="HIFI X Player macOS Main Disc Interface" width="100%">
+<img src="assets/app-preview-en.jpg" alt="HIFI X Player 3.0 Industrial Studio Console" width="100%">
 </p>
 
 > **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility & setup notes**, and **community issue tracking**.
@@ -56,34 +56,27 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **Single-Track & Batch Album Audit (`⌘⇧B`):** Scans your playlist or recursively inspects album folders using repeated 16K Blackman-Harris FFT analysis (supporting PCM, APE, and uncompressed DSD) on a throttled background queue that never interrupts playback. Detects suspicious lossy-to-lossless transcodes, measures optional Hi-Res 23–40 kHz extension, exports **2× Retina PNG Album Audit Cards** and **CSV reports**, and offers one-click **"Play Clean Only"**.
 - **One-Click Signal Path Share Card (`⌘⇧S`):** Generates crisp 2× Retina PNG cards (Obsidian brushed metal or Translucent frosted glass) showing album art, real-time audio chain, and only genuinely verified evidence (12-case CRC, 16K FFT mini spectrum, and verified `REF 95/100` digital reference score when established).
 
-### 4. Dedicated Music Library, Tactile UI & Menu Bar Mini Player
-- **Dedicated Music Library (`⌘⇧L`) & `.m3u8` Playlists (`⌥⌘S`):** SQLite + FSEvents watched folders with Album Cover Wall, Artists, All Tracks, audiophile format filters (`DSD` / `Hi-Res` / `Lossless`), instant search, UTF-8 `.m3u8` import/export, and automatic Library launch after DAC selection when starting with an empty queue.
-- **Six Curated Skins:** Disc (vinyl turntable with animated metallic tonearm & 120-band logarithmic spectrum), **Pocket** (portable Hi-Fi DAP style), plus four procedural atmosphere themes (**Dawn Titanium**, **Velocity Ice**, **Moonlit Orbit**, **Rain Neon**).
+### 4. Industrial Studio 3.0 Console, 64-bit AudioDSP & Fast Music Library
+- **Industrial Studio 3.0 Console (`1240×800`):** Machined brushed-titanium console featuring a 33.3 RPM 3D vinyl platter, calibrated **Baerwald-A S-shaped tonearm geometry** (`<1.8°` tracking error), 384 kHz dual-mirror 8192-pt FFT spectrum, live stereo phase radar, and ~80% lower GPU overdraw—100% isolated from the DAC real-time `IOProc`.
+- **Optional 64-bit IEEE-754 AudioDSP Studio (`⌘E`):** Planar-double 10-band Parametric EQ + AutoEQ headphone library, 2×/4×/8× polyphase integer upsampling, natural head-shadow Crossfeed, True-Peak Limiter, and 24-bit TPDF dither (automatically bypassed in strict `0-ULP` Bit-Perfect mode with honest signal-path reporting).
+- **189× Faster Music Library (`⌘⇧L`), Spotlight (`⌘K`) & `.m3u8` Playlists (`⌥⌘S`):** SQLite + FSEvents watched folders with Album Cover Wall, Artists, All Tracks, audiophile format filters (`DSD` / `Hi-Res` / `Lossless`), instant Spotlight search (`⌘K`), and UTF-8 `.m3u8` import/export—powered by a **14.52× vectorized engine** and 128-byte cache-line isolated SPSC ring buffer.
 - **Menu Bar Mini Player:** Live sample-rate / DSD status badge in the macOS menu bar with a seekable progress bar, transport controls, and quick Share Card access.
 - **Bilingual & Privacy-First:** Instant **English / 中文** UI toggle; online lyrics search (LRCLIB, NetEase, QQ Music) is **disabled by default** until you explicitly opt in; local `.lrc` / `.txt` lyrics work 100% offline.
 
 <details open>
-<summary><strong>Signal Path Verification Card &amp; Pocket DAP Mode</strong></summary>
+<summary><strong>Signal Path Verification Card</strong></summary>
 <br>
-<table>
-<tr>
-<td width="66%" align="center">
-<img src="assets/signal-path-card.jpg" alt="HIFI X Player Signal Path Share Card"><br>
-<sub><strong>One-Click Signal Path Share Card (<code>⌘⇧S</code>)</strong> — 2× Retina PNG showing verified DAC chain, 12/12 CRC, 16K FFT Hi-Res extension, and REF 95/100</sub>
-</td>
-<td width="34%" align="center">
-<img src="assets/skin-pocket-en.jpg" alt="HIFI X Player Pocket DAP Spectrum Mode"><br>
-<sub><strong>Pocket DAP Mode</strong> — Compact portable Hi-Fi layout with live logarithmic spectrum &amp; DR meter</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/signal-path-card.jpg" alt="HIFI X Player Signal Path Share Card" width="72%"><br>
+<sub><strong>One-Click Signal Path Share Card (<code>⌘⇧S</code>)</strong> — 2× Retina PNG showing verified DAC chain, 12/12 CRC, FFT Hi-Res extension, and REF 95/100</sub>
+</p>
 </details>
 
 ---
 
 ## Download & Installation
 
-- **Latest Release:** [`HiFiXPlayer-1.3.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (5.0 MB · Apple Silicon `arm64` + Intel `x86_64`)
+- **Latest Release:** [`HiFiXPlayer-3.0.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (6.5 MB · Apple Silicon `arm64` + Intel `x86_64`)
 - **System Requirements:** macOS 13.0 Ventura or later
 - **Official Mirror:** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
@@ -98,19 +91,19 @@ brew install --cask kewellxing/tap/hifi-x-player
 Every official release ships with a `.sha256` file. Verify your download before opening:
 
 ```bash
-shasum -a 256 HiFiXPlayer-1.3.0-universal.dmg
+shasum -a 256 HiFiXPlayer-3.0.0-universal.dmg
 ```
 
-Expected SHA-256 for **v1.3.0 (Build 53)**:
+Expected SHA-256 for **v3.0.0 (Build 300)**:
 ```text
-0b63d44c25c6e26427df7440e3e6ef197ad4bd462fda2751133323e538d7fc17
+f002add9807b6d02f64484fe298f6300c84211e13d81709eef9b846d5b008569
 ```
 
 ### First-Launch Note (Early-Access Build — Not Yet Apple Notarized)
 
 > This early-access release is **not yet notarized with an Apple Developer ID**, so macOS Gatekeeper will show a standard unverified-developer warning on first launch. You can verify the exact SHA-256 checksum above before opening.
 
-1. Open `HiFiXPlayer-1.3.0-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
+1. Open `HiFiXPlayer-3.0.0-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
 2. Double-click **HIFI X Player.app** (if macOS blocks it, click **Done** / **OK**).
 3. Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to *"HIFI X Player was blocked"*.
 
