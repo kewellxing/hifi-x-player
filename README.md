@@ -11,13 +11,14 @@ Native Core Audio Exclusive (Hog Mode) · Industrial Studio 3.0 Console · PCM /
 
 <p align="center">
 <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
+<a href="https://www.hifixplayer.com/studio"><img src="https://img.shields.io/badge/Web_Lab-Try_3D_Console_in_Browser-68d4e8?style=for-the-badge" alt="Try Web Lab"></a>
 <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v3.0.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
 <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
 <a href="https://www.hifixplayer.com/buy"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_Early_Access_$11.99-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
 
 <p align="center">
-<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
+<strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://www.hifixplayer.com/studio">Web Lab (Try in Browser)</a> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC Compatibility</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">Bit-Perfect Guide</a> · <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 ---
@@ -25,6 +26,8 @@ Native Core Audio Exclusive (Hog Mode) · Industrial Studio 3.0 Console · PCM /
 <p align="center">
 <img src="assets/app-preview-en.jpg" alt="HIFI X Player 3.0 Industrial Studio Console" width="100%">
 </p>
+
+> **▶ Try in Browser (No Download):** Experience the **[1:1 Industrial Studio 3.0 Web Lab](https://www.hifixplayer.com/studio)** directly in your browser (100% local decoding, zero server upload) — spin the 3D vinyl turntable, run a **16K Blackman-Harris FFT Fake-FLAC check**, and export a shareable PNG audit card. *(Note: Browser sandboxes force OS mixing; true `0-ULP` Bit-Perfect Hog Mode, DoP v1.1 DSD, and 64K batch album audits require the macOS Native App `v3.0.0`.)*
 
 > **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility & setup notes**, and **community issue tracking**.
 

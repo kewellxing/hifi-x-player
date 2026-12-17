@@ -10,14 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/官网-hifixplayer.com-d4a259?style=for-the-badge" alt="官网"></a>
+  <a href="https://www.hifixplayer.com/?lang=zh"><img src="https://img.shields.io/badge/官网-hifixplayer.com-d4a259?style=for-the-badge" alt="官网"></a>
+  <a href="https://www.hifixplayer.com/studio?lang=zh"><img src="https://img.shields.io/badge/在线实验室-浏览器体验_3.0_控制台-68d4e8?style=for-the-badge" alt="在线体验 Web Lab"></a>
   <a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/下载-v3.0.0_通用版_DMG-35c48c?style=for-the-badge" alt="下载最新版"></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ 通用版">
   <a href="https://www.hifixplayer.com/buy?lang=zh"><img src="https://img.shields.io/badge/授权-60分钟免费试听_%7C_早鸟买断_¥88-2b3137?style=for-the-badge" alt="价格与试听"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC 兼容说明</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">macOS 位完美指南</a> · <a href="CHANGELOG.md">更新日志</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://www.hifixplayer.com/studio?lang=zh">在线体验 (Web Lab)</a> · <a href="https://www.hifixplayer.com/dac-compatibility">DAC 兼容说明</a> · <a href="https://www.hifixplayer.com/macos-bit-perfect-guide">macOS 位完美指南</a> · <a href="CHANGELOG.md">更新日志</a>
 </p>
 
 ---
@@ -25,6 +26,8 @@
 <p align="center">
   <img src="assets/app-preview-zh.jpg" alt="HIFI X Player 3.0 Industrial Studio 工业控制台主界面" width="100%">
 </p>
+
+> **▶ 免下载在线体验：** 在浏览器中直接打开 **[Industrial Studio 3.0 在线实验室](https://www.hifixplayer.com/studio?lang=zh)**（100% 本地解码，绝不上传服务器）——体验 1:1 3D 黑胶唱盘、**16K Blackman-Harris FFT 真假无损检测**与一键导出 PNG 鉴定分享图。*（注：浏览器沙盒会强制经过系统混音；真正的 `0-ULP` Bit-Perfect 独占直通、DoP v1.1 DSD 与 64K 整专批量体检需下载 macOS 原生版 `v3.0.0`。）*
 
 > **仓库说明：** HIFI X Player 是一款商业闭源 macOS 软件。本官方公开仓库用于发布经校验的 **GitHub Releases 正式版安装包（Universal DMG + SHA-256）**、**公开更新日志**、**USB DAC 兼容与设置说明** 以及 **社区 Issue 反馈**。
 
