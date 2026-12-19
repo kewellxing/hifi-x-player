@@ -12,7 +12,7 @@ Native Core Audio Exclusive (Hog Mode) · Industrial Studio 3.0 Console · PCM /
 <p align="center">
 <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Website"></a>
 <a href="https://www.hifixplayer.com/studio"><img src="https://img.shields.io/badge/Web_Lab-Try_3D_Console_in_Browser-68d4e8?style=for-the-badge" alt="Try Web Lab"></a>
-<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v3.0.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
+<a href="https://github.com/kewellxing/hifi-x-player/releases/latest"><img src="https://img.shields.io/badge/Download-v3.1.0_Universal_DMG-35c48c?style=for-the-badge" alt="Download Latest Release"></a>
 <img src="https://img.shields.io/badge/macOS-13.0%2B_(Apple_Silicon_%26_Intel)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 13+ Universal">
 <a href="https://www.hifixplayer.com/buy"><img src="https://img.shields.io/badge/License-60--Min_Free_Trial_%7C_Early_Access_$11.99-2b3137?style=for-the-badge" alt="Pricing"></a>
 </p>
@@ -24,10 +24,10 @@ Native Core Audio Exclusive (Hog Mode) · Industrial Studio 3.0 Console · PCM /
 ---
 
 <p align="center">
-<img src="assets/app-preview-en.jpg" alt="HIFI X Player 3.0 Industrial Studio Console" width="100%">
+<img src="assets/app-preview-3.1.0.jpg" alt="HIFI X Player 3.1 Industrial Studio Console" width="100%">
 </p>
 
-> **▶ Try in Browser (No Download):** Experience the **[1:1 Industrial Studio 3.0 Web Lab](https://www.hifixplayer.com/studio)** directly in your browser (100% local decoding, zero server upload) — spin the 3D vinyl turntable, run a **16K Blackman-Harris FFT Fake-FLAC check**, and export a shareable PNG audit card. *(Note: Browser sandboxes force OS mixing; true `0-ULP` Bit-Perfect Hog Mode, DoP v1.1 DSD, and 64K batch album audits require the macOS Native App `v3.0.0`.)*
+> **▶ Try in Browser (No Download):** Experience the **[1:1 Industrial Studio 3.0 Web Lab](https://www.hifixplayer.com/studio)** directly in your browser (100% local decoding, zero server upload) — spin the 3D vinyl turntable, run a **16K Blackman-Harris FFT Fake-FLAC check**, and export a shareable PNG audit card. *(Note: Browser sandboxes force OS mixing; true `0-ULP` Bit-Perfect Hog Mode, DoP v1.1 DSD, and 64K batch album audits require the macOS Native App `v3.1.0`.)*
 
 > **About this repository:** HIFI X Player is commercial, closed-source macOS software. This official public repository hosts verified **GitHub Releases** (Universal `.dmg` + `SHA-256` checksums), public **changelogs**, **USB DAC compatibility & setup notes**, and **community issue tracking**.
 
@@ -59,10 +59,11 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 - **Single-Track & Batch Album Audit (`⌘⇧B`):** Scans your playlist or recursively inspects album folders using repeated 16K Blackman-Harris FFT analysis (supporting PCM, APE, and uncompressed DSD) on a throttled background queue that never interrupts playback. Detects suspicious lossy-to-lossless transcodes, measures optional Hi-Res 23–40 kHz extension, exports **2× Retina PNG Album Audit Cards** and **CSV reports**, and offers one-click **"Play Clean Only"**.
 - **One-Click Signal Path Share Card (`⌘⇧S`):** Generates crisp 2× Retina PNG cards (Obsidian brushed metal or Translucent frosted glass) showing album art, real-time audio chain, and only genuinely verified evidence (12-case CRC, 16K FFT mini spectrum, and verified `REF 95/100` digital reference score when established).
 
-### 4. Industrial Studio 3.0 Console, 64-bit AudioDSP & Fast Music Library
-- **Industrial Studio 3.0 Console (`1240×800`):** Machined brushed-titanium console featuring a 33.3 RPM 3D vinyl platter, calibrated **Baerwald-A S-shaped tonearm geometry** (`<1.8°` tracking error), 384 kHz dual-mirror 8192-pt FFT spectrum, live stereo phase radar, and ~80% lower GPU overdraw—100% isolated from the DAC real-time `IOProc`.
-- **Optional 64-bit IEEE-754 AudioDSP Studio (`⌘E`):** Planar-double 10-band Parametric EQ + AutoEQ headphone library, 2×/4×/8× polyphase integer upsampling, natural head-shadow Crossfeed, True-Peak Limiter, and 24-bit TPDF dither (automatically bypassed in strict `0-ULP` Bit-Perfect mode with honest signal-path reporting).
-- **189× Faster Music Library (`⌘⇧L`), Spotlight (`⌘K`) & `.m3u8` Playlists (`⌥⌘S`):** SQLite + FSEvents watched folders with Album Cover Wall, Artists, All Tracks, audiophile format filters (`DSD` / `Hi-Res` / `Lossless`), instant Spotlight search (`⌘K`), and UTF-8 `.m3u8` import/export—powered by a **14.52× vectorized engine** and 128-byte cache-line isolated SPSC ring buffer.
+### 4. Industrial Studio 3.1 Console, OpenSubsonic / Navidrome NAS, 16× 64-bit DSP & PCM→DSD256
+- **OpenSubsonic / Navidrome Lossless NAS Client:** Direct lossless connection (no Finder SMB mount required) using salted MD5 auth with passwords stored securely in **macOS Keychain**. Forces `format=raw` un-transcoded FLAC / WAV / DSD streaming through a configurable **1 / 2 / 5 / 10 GB LRU disk cache**, plus offline NAS/external-drive mount protection.
+- **16× 2048-Tap Upsampler & Real-Time PCM → DSD256 DoP v1.1 (`⌘E`):** Optional IEEE-754 64-bit planar-double AudioDSP Studio featuring 10-band PEQ + AutoEQ, up to **16× (768 kHz) 2048-tap Kaiser-Bessel polyphase upsampling** (Sinc-M / Apodizing / MinPhase / Closed-Form), and **5th/7th-order Sigma-Delta PCM → DSD64/128/256 DoP v1.1** with HQPlayer-style `-3 dB` soft-knee headroom and strict 44.1 kHz-family DoP guardrails (auto-bypassed in strict `0-ULP` Bit-Perfect mode).
+- **Industrial Studio 3.1 Console (`1240×800`) & True-RTA Spectrum:** Machined brushed-titanium console with 33.3 RPM 3D platter, calibrated **Baerwald-A tonearm** (`<1.8°`), **luminous word-by-word lyrics** (Enhanced LRC / YRC), **True-RTA Kaiser-Sinc anti-aliased spectrum** (zero ultrasonic aliasing on DSD/Hi-Res, fixed `s.deviceRate` scaling), and **~2.3% idle background CPU** with full 60 FPS foreground animations.
+- **3D Vinyl Record Shelf, 8 Dynamic Smart Playlists & Cover Art Engine (`⌘⇧L`):** Native mouse-wheel/trackpad 3D vinyl crate browsing, SQLite v3 activity tracking (`Loved`, `Rediscover`, `Golden Ear`, `DSD`, etc.), anti-mismatch multi-provider cover art search engine, `⌘K` Spotlight search, and UTF-8 `.m3u8` playlists.
 - **Menu Bar Mini Player:** Live sample-rate / DSD status badge in the macOS menu bar with a seekable progress bar, transport controls, and quick Share Card access.
 - **Bilingual & Privacy-First:** Instant **English / 中文** UI toggle; online lyrics search (LRCLIB, NetEase, QQ Music) is **disabled by default** until you explicitly opt in; local `.lrc` / `.txt` lyrics work 100% offline.
 
@@ -79,7 +80,7 @@ Most macOS audio players either route audio through the macOS system mixer (sile
 
 ## Download & Installation
 
-- **Latest Release:** [`HiFiXPlayer-3.0.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (6.5 MB · Apple Silicon `arm64` + Intel `x86_64`)
+- **Latest Release:** [`HiFiXPlayer-3.1.0-universal.dmg`](https://github.com/kewellxing/hifi-x-player/releases/latest) (6.8 MB · Apple Silicon `arm64` + Intel `x86_64`)
 - **System Requirements:** macOS 13.0 Ventura or later
 - **Official Mirror:** [www.hifixplayer.com](https://www.hifixplayer.com/)
 
@@ -94,19 +95,19 @@ brew install --cask kewellxing/tap/hifi-x-player
 Every official release ships with a `.sha256` file. Verify your download before opening:
 
 ```bash
-shasum -a 256 HiFiXPlayer-3.0.0-universal.dmg
+shasum -a 256 HiFiXPlayer-3.1.0-universal.dmg
 ```
 
-Expected SHA-256 for **v3.0.0 (Build 300)**:
+Expected SHA-256 for **v3.1.0 (Build 310)**:
 ```text
-f002add9807b6d02f64484fe298f6300c84211e13d81709eef9b846d5b008569
+73e2acc92227a169f653b9abcecea8e66d90ba26d7cfd054262600887fbe35fc
 ```
 
 ### First-Launch Note (Early-Access Build — Not Yet Apple Notarized)
 
 > This early-access release is **not yet notarized with an Apple Developer ID**, so macOS Gatekeeper will show a standard unverified-developer warning on first launch. You can verify the exact SHA-256 checksum above before opening.
 
-1. Open `HiFiXPlayer-3.0.0-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
+1. Open `HiFiXPlayer-3.1.0-universal.dmg` and drag **HIFI X Player.app** into your **Applications** folder.
 2. Double-click **HIFI X Player.app** (if macOS blocks it, click **Done** / **OK**).
 3. Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to *"HIFI X Player was blocked"*.
 

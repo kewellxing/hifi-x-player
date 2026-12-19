@@ -4,6 +4,16 @@ All notable user-facing changes to **HIFI X Player** for macOS are documented in
 
 ---
 
+## [3.1.0] (Build 310) — 2026-12-19
+
+### Added & Improved
+- **OpenSubsonic / Navidrome Lossless NAS Client:** Native direct connection (no Finder SMB mount required) with salted MD5 authentication, **macOS Keychain** credential storage, strict `format=raw` un-transcoded FLAC / WAV / DSD streaming, configurable **1 / 2 / 5 / 10 GB LRU disk cache**, and offline NAS/external-drive mount protection.
+- **2048-Tap 16× Upsampler & Real-Time PCM → DSD256 DoP v1.1 (`⌘E`):** Upgraded the optional 64-bit IEEE-754 AudioDSP engine to **16× (768 kHz) 2048-tap Kaiser-Bessel polyphase upsampling** (Sinc-M / Apodizing / MinPhase / Closed-Form) and real-time **5th/7th-order Sigma-Delta PCM → DSD64/128/256 DoP v1.1** with HQPlayer-style `-3 dB` soft-knee headroom, tightened Lee stability bounds, and strict `44.1 kHz`-family DoP v1.1 guardrails (automatic fallback to 64-bit PCM upsampling on `48k/96k/192k` sources).
+- **3D Vinyl Record Shelf, Luminous Word-by-Word Lyrics & Smart Playlists:** Added native mouse-wheel/trackpad 3D vinyl crate browsing, **Enhanced LRC / YRC word-by-word karaoke lyrics** with cover-tinted glow, **8 dynamic smart playlists** (SQLite v3 activity tracking), and an anti-mismatch multi-provider **Online Cover Art Search Engine**.
+- **True-RTA Spectrum & Lossless CPU Optimization:** Fixed the `s.deviceRate` tap-rate scaling mismatch on upsampled/DSD streams and upgraded `Analyzer` to Kaiser-Sinc anti-aliased same-family decimation with peak-bin True-RTA scaling (`0.0%` ultrasonic aliasing). Reduced background idle CPU from **44.3% to 2.3%** and memory from **421 MB to 360 MB** while preserving full 60 FPS foreground animations.
+
+---
+
 ## [3.0.0] (Build 300) — 2026-12-07
 
 ### Added & Improved
